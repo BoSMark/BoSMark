@@ -1,6 +1,6 @@
 # BoS OS
 
-The Business of Software Operating System. A structured way for a founder or leadership team to write down how their company actually works, then give AI a governed place inside it, built by [Business of Software](https://businessofsoftware.org).
+The BoS OS - Business of Software Operating System. A structured way for a founder or leadership team to write down how their company actually works, then give AI a governed place inside it, built by [Business of Software](https://businessofsoftware.org).
 
 ## Where to start
 
